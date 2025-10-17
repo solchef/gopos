@@ -1,4 +1,4 @@
-module changeme
+module github.com/solchef/gopos.git
 
 go 1.24.0
 
